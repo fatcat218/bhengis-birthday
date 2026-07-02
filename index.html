@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A birthday surprise made for Devika's 20th.">
+  <title>Bhengi Turns 20</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">B</span><span>Bhengi turns 20</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="quiz.html" data-page="quiz">Game</a>
+      <a href="gallery.html" data-page="gallery">Gallery</a>
+      
+      <a href="music.html" data-page="music">Music</a>
+      
+      <a href="finale.html" data-page="finale">Finale</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="birthday-hero" aria-labelledby="birthday-headline">
+      <div class="floating-party" aria-hidden="true">
+        <span class="party-float heart heart-1">♥</span>
+        <span class="party-float heart heart-2">♥</span>
+        <span class="party-float heart heart-3">♥</span>
+        <span class="party-float heart heart-4">♥</span>
+        <span class="party-float heart heart-5">♥</span>
+        <span class="party-float popper popper-1">🎉</span>
+        <span class="party-float popper popper-2">🎊</span>
+        <span class="party-float popper popper-3">🎉</span>
+        <span class="party-float confetti-mark confetti-1"></span>
+        <span class="party-float confetti-mark confetti-2"></span>
+        <span class="party-float confetti-mark confetti-3"></span>
+        <span class="party-float confetti-mark confetti-4"></span>
+        <span class="party-float confetti-mark confetti-5"></span>
+        <span class="party-float confetti-mark confetti-6"></span>
+      </div>
+
+      <div class="balloons" aria-hidden="true">
+        <span class="balloon" style="--bln:#e892b1; left:7%; --rise:15s; --sway:24px; animation-delay:-2s;"></span>
+        <span class="balloon" style="--bln:#8c5bb9; left:21%; --rise:19s; --sway:-18px; animation-delay:-9s;"></span>
+        <span class="balloon" style="--bln:#f3bd4e; right:11%; --rise:17s; --sway:26px; animation-delay:-5s;"></span>
+        <span class="balloon" style="--bln:#5fc6b5; right:24%; --rise:22s; --sway:-22px; animation-delay:-13s;"></span>
+        <span class="balloon" style="--bln:#e2a062; left:42%; --rise:20s; --sway:16px; animation-delay:-16s;"></span>
+      </div>
+
+      <div class="birthday-copy">
+        <p class="birthday-kicker">29th June</p>
+        <h1 id="birthday-headline">Bhengi turns <em data-celebrate title="tap me!">20</em>.</h1>
+        <p class="lead">Your wifey wishes for your success, and good health. Keep shining.</p>
+        <button class="button gift-button" type="button" data-gift-button>
+          <span>Get your gift</span>
+          <span aria-hidden="true">🎁</span>
+        </button>
+      </div>
+
+      <a class="scroll-capsule" href="#video-surprise" aria-label="Scroll down to the birthday video">
+        <span>scroll for a surprise</span>
+        <span class="scroll-arrow">↓</span>
+      </a>
+    </section>
+
+    <div class="gift-popover" data-gift-popover aria-hidden="true">
+      <div class="gift-celebration" aria-hidden="true">
+        <span>🎉</span>
+        <span>✨</span>
+        <span>💗</span>
+        <span>🎊</span>
+        <span>⭐</span>
+        <span>🎉</span>
+      </div>
+      <figure class="gift-card">
+        <img src="assets/images/bhengi-gift.jpg" alt="A childhood photo of Bhengi">
+        <figcaption>gift unlocked 🎁</figcaption>
+      </figure>
+    </div>
+
+    <section class="video-surprise" id="video-surprise" aria-labelledby="video-heading">
+      <div class="video-copy">
+        <h2 id="video-heading">Always gonna be<br><em>there for you.</em></h2>
+        <p class="video-birthday-line">Happy 20th birthday,<br>meri Bhengi.</p>
+        <a class="continue-random" href="quiz.html">
+          <span>Continue to other<br>random stuff I made</span>
+          <span class="continue-arrow">→</span>
+        </a>
+      </div>
+
+      <div class="video-frame">
+        <span class="video-sticker sticker-top">birthday girl ✦</span>
+        <video id="birthday-video" controls playsinline preload="metadata">
+          <source src="assets/videos/devika-birthday-edit.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+        <button class="video-play-button" type="button" data-video-play aria-label="Play Devika's birthday video with sound">
+          <span class="video-play-icon">▶</span>
+          <span>tap to play with sound</span>
+        </button>
+        <span class="video-sticker sticker-bottom">press play ♫</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Handmade for Devika, with an unreasonable amount of affection.</footer>
+  <script src="site-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
